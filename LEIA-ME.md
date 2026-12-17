@@ -33,13 +33,11 @@ Tirado do CardápioWeb (`app.cardapioweb.com/laukas_burguer`) em 17/12/2026, com
 
 Adicionais pagos (vira combo, turbinar, guarnições, etc.) viraram "Adicional". Pizza: escolha de até 2 sabores (meio a meio). Combos com troca de item mais caro (Galera, Tripla Fome) usam escolha + adicional "(diferença)".
 
-`LOJA_ID = "laukas"` · **Demonstração** (`MODO_DEMO = true` no `index.html` e no `painel.html`). Senha do painel em demonstração: `1234`.
+`LOJA_ID = "laukas"` · **Online** desde 17/12/2026 (`MODO_DEMO = false`): pedidos no Firebase `meucardapiodigital-ce935`, em `lojas/laukas` (`admins: ["laukas@gmail.com"]`). O login `laukas@gmail.com` em Authentication é criado pelo Lucas (a senha é dele).
 
-## Publicar (só quando o Lucas mandar)
-1. Criar a loja `lojas/laukas` no Firebase `meucardapiodigital-ce935` com o login do dono (a senha é do Lucas).
-2. Trocar `MODO_DEMO` para `false` no `index.html` e no `painel.html`.
-3. Repositório `meucardapiodigital/laukas`: enviar tudo desta pasta, inclusive `img\` e `lib\leaflet\` (Pages em `main` / root).
-4. Cardápio: https://meucardapiodigital.github.io/laukas/ · Painel: …/painel.html · Instalar o painel no PC da loja com `Instalar-Painel-Laukas.bat`.
+## Publicado
+Repositório `meucardapiodigital/laukas` (Pages em `main` / root), com `img\` e `lib\leaflet\`. Cardápio: https://meucardapiodigital.github.io/laukas/ · Painel: https://meucardapiodigital.github.io/laukas/painel.html · Instalar o painel no PC da loja com `Instalar-Painel-Laukas.bat`.
+Cadastrado no Sistema Lima Tech em "Em análise" (Prospecção) em 17/12/2026. Excluir pedido continua liberado só para toplanche e vickburger.
 
 ## Confirmar com o dono
 - **Bairros e taxas:** os 5 do `LOCAIS` são **exemplo** (Cidade Nova R$ 5, Nova Cidade R$ 6, Novo Aleixo R$ 7, Cidade de Deus R$ 8, Santa Etelvina R$ 8). O CardápioWeb não mostra a tabela.
